@@ -1148,3 +1148,4 @@ h2.title { font-size: clamp(34px, 3.4vw + 12px, 76px); }
   .qmap__inner--vis { width: 160%; transform: translateX(-28%); }
   .quarter-wide--render img { aspect-ratio: 4 / 3; }
 }
+.partner__logo--mark img { height: 56px; }
