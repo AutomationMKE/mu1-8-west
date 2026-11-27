@@ -1,0 +1,10 @@
+# Lokale Werkzeug-Konfiguration nicht veröffentlichen
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Ungenutzte Bilder nicht veröffentlichen
+assets/img/ansicht-west.jpg
+assets/img/quartier-drohne.jpg
+assets/img/quartier-lageplan.png
