@@ -185,7 +185,7 @@
     });
     selectFloor("eg");
 
-    // 1. OG: komplett oder geteilt
+    // 1. OG: G03 und G04 einzeln oder verbunden
     var split = $("[data-split]", explorer);
     if (split) {
       var opts = $$("[data-split-opt]", split);
@@ -198,7 +198,8 @@
           split.setAttribute("data-mode", v);
         });
       });
-      split.setAttribute("data-mode", "ganz");
+      var pressed = $("[data-split-opt][aria-pressed='true']", split);
+      split.setAttribute("data-mode", pressed ? pressed.getAttribute("data-split-opt") : "zwei");
     }
 
     // "Diese Fläche anfragen" belegt das Formular vor
