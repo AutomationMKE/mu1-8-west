@@ -185,7 +185,7 @@
     });
     selectFloor("eg");
 
-    // 1. OG: G03 und G04 einzeln oder verbunden
+    // 1. OG: G03 und G04 (Schema statisch, Umschalter entfernt)
     var split = $("[data-split]", explorer);
     if (split) {
       var opts = $$("[data-split-opt]", split);
